@@ -1,0 +1,3 @@
+# PyScript loads this module into the in-browser Python before main.py runs.
+[files]
+"./ratiolens.py" = ""

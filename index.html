@@ -10,6 +10,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230066FF'/%3E%3Ctext x='16' y='22' font-family='Inter,Arial,sans-serif' font-size='15' font-weight='800' fill='white' text-anchor='middle'%3E%25%3C/text%3E%3C/svg%3E" />
   <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@pyscript/core@0.7.31/dist/core.css" />
+  <script type="module" src="https://cdn.jsdelivr.net/npm/@pyscript/core@0.7.31/dist/core.js"></script>
 </head>
 <body>
 
@@ -26,15 +28,15 @@
     <section class="card" aria-label="Financial statement inputs">
       <div id="inputs"></div>
       <div class="btn-row">
-        <button class="btn btn-primary" id="sample">Load sample company</button>
-        <button class="btn btn-outline" id="reset">Reset</button>
+        <button class="btn btn-primary" id="sample" disabled>Load sample company</button>
+        <button class="btn btn-outline" id="reset" disabled>Reset</button>
       </div>
       <p class="footnote">All analysis runs in your browser — nothing is uploaded. Benchmarks are general-purpose; sector norms vary.</p>
     </section>
 
     <!-- dashboard -->
     <section aria-label="Ratio dashboard">
-      <p id="empty-note">Enter figures on the left — or load the sample company — to see the dashboard.</p>
+      <p id="empty-note">Starting Python…</p>
 
       <div id="dashboard" hidden>
         <div class="health-row card">
@@ -69,7 +71,6 @@
     </div>
   </footer>
 
-  <script src="ratios.js"></script>
-  <script src="app.js"></script>
+  <script type="py" src="./main.py" config="./pyscript.toml"></script>
 </body>
 </html>

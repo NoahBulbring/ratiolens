@@ -120,3 +120,5 @@ h2.sub { font-size: 15px; font-weight: 700; margin: 24px 0 12px; color: var(--wh
 .footnote { color: var(--grey); font-size: 12.5px; margin-top: 20px; }
 .footer { border-top: 1px solid var(--line); padding: 22px 0 40px; color: var(--grey); font-size: 13px; }
 .footer a { color: var(--blue); text-decoration: none; }
+
+.btn:disabled { opacity: 0.5; cursor: wait; }
